@@ -1,0 +1,5 @@
+Launch browser successfully!
+Load browser successfully
+Account is created successfully.
+Confirmation message or redirection to login page is displayed.
+All test cases passed!

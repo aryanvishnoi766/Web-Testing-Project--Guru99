@@ -1,0 +1,4 @@
+Launch browser successfully!
+Load browser successfully
+Enter a valid email address
+All test cases passed!
